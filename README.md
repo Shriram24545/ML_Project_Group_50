@@ -51,9 +51,7 @@ Lower scores indicate better performance.
 ## Repository Structure
 
 - notebooks/: Analysis, model development and final pipeline
-- submissions/: Generated Kaggle submission files
-- reports/: Experiment comparisons and findings
-- requirements.txt: Python dependencies
+- csv_datasets_submissions/: Generated Kaggle submission files
 
 ## Reproducibility
 
