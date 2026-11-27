@@ -52,6 +52,7 @@ Lower scores indicate better performance.
 
 - notebooks/: Analysis, model development and final pipeline
 - csv_datasets_submissions/: Generated Kaggle submission files
+- README.md: This file, which you are reading right now, how curious.
 
 ## Reproducibility
 
